@@ -7,4 +7,4 @@ echo "hello friends"
 echo "hi vishal"
 echo "hii rani bankar   "
 echo "how are usd "
-echo "hi vishal"ls
+echo "hi vishal"
